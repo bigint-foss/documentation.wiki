@@ -7,7 +7,7 @@ Documentation of [bool64.com](https://bool64.com) Face Search API Product
 - [ ] Bool64 Account ([Register Here](https://user.bool64.com/auth/register))
 - [ ] Bool64 Token (Get it on your user-panel/tokens)
 - [ ] Assigned Server (Get it on your user-panel/setting)
-- [ ] All Request must contain **Bool64-Api-Key**
+- [ ] All Request must contain **B64-Api-Key**
 
 ## Variables
 
