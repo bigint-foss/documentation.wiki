@@ -4,10 +4,10 @@ Documentation of [bigint.id](https://bigint.id) Face Search API Product
 
 ## General Requirements
 
-- [ ] Bool64 Account ([Register Here](https://panel-fs.bigint.id/auth/register))
-- [ ] Bool64 Token (Get it [here](https://panel-fs.bigint.id/tokens?page=token-list))
+- [ ] BIGINT FS Account ([Register Here](https://panel-fs.bigint.id/auth/register))
+- [ ] BIGINT FS Token (Get it [here](https://panel-fs.bigint.id/tokens?page=token-list))
 - [ ] Assigned Server (Get it [here](https://panel-fs.bigint.id/settings?page=subscriptions))
-- [ ] All Request must contain **B64-Api-Key**
+- [ ] All Request must contain **B64-Api-Key** header
 
 ## Variables
 
