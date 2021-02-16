@@ -1,12 +1,12 @@
 # Face Search API Documentation
 
-Documentation of [bool64.com](https://bool64.com) Face Search API Product
+Documentation of [bigint.id](https://bigint.id) Face Search API Product
 
 ## General Requirements
 
-- [ ] Bool64 Account ([Register Here](https://user.bool64.com/auth/register))
-- [ ] Bool64 Token (Get it [here](https://user.bool64.com/tokens?page=token-list))
-- [ ] Assigned Server (Get it [here](https://user.bool64.com/settings?page=subscriptions))
+- [ ] Bool64 Account ([Register Here](https://panel-fs.bigint.id/auth/register))
+- [ ] Bool64 Token (Get it [here](https://panel-fs.bigint.id/tokens?page=token-list))
+- [ ] Assigned Server (Get it [here](https://panel-fs.bigint.id/settings?page=subscriptions))
 - [ ] All Request must contain **B64-Api-Key**
 
 ## Variables
@@ -15,7 +15,7 @@ Before begin the API Documentation, here's example of required "variable" that w
 
 | Variable    | Example Value                              |
 |-------------|--------------------------------------------|
-| server_addr | https://fs-serv.bool64.com                 |
+| server_addr | https://imgp-fs.bigint.id                 |
 | token       | Q77BG0E02x5TRR4Bzgyl5.U4BDLbeKJep6Ga6iIK5e |
 
 ## Contents
@@ -40,7 +40,7 @@ Before begin the API Documentation, here's example of required "variable" that w
 
 ```bash
 curl --request POST \
-  --url https://fs-serv.bool64.com/api/v1/face/add \
+  --url https://imgp-fs.bigint.id/api/v1/face/add \
   --header 'B64-Api-Key: Q77BG0E02x5TRR4Bzgyl5.U4BDLbeKJep6Ga6iIK5e' \
   --header 'Content-Type: multipart/form-data' \
   --form file=@/path/to/file.jpg \
@@ -59,7 +59,7 @@ curl --request POST \
 
 ```bash
 curl --request POST \
-  --url https://fs-serv.bool64.com/api/v1/face/find \
+  --url https://imgp-fs.bigint.id/api/v1/face/find \
   --header 'B64-Api-Key: Q77BG0E02x5TRR4Bzgyl5.U4BDLbeKJep6Ga6iIK5e' \
   --header 'Content-Type: multipart/form-data' \
   --form file=@/path/to/file.jpg
@@ -77,7 +77,7 @@ curl --request POST \
 
 ```bash
 curl --request POST \
-  --url https://fs-serv.bool64.com/api/v1/face/delete?face_id=4bc63f0e-7631-462d-b525-9e904a561e3a \
+  --url https://imgp-fs.bigint.id/api/v1/face/delete?face_id=4bc63f0e-7631-462d-b525-9e904a561e3a \
   --header 'B64-Api-Key: Q77BG0E02x5TRR4Bzgyl5.U4BDLbeKJep6Ga6iIK5e'
 ```
 
